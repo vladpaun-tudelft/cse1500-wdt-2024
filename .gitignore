@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs
+*.log
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Build artifacts
+dist/
+build/
+.next/
+.cache/
+coverage/
+
+# React tooling
+*.map
+
+# Environment files
+.env
+.env.*          # do not commit secrets
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Misc
+.sass-cache/
+*.pid
